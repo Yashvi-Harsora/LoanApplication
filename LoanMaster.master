@@ -1,0 +1,32 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="LoanMaster.master.cs" Inherits="LoanMaster" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+            <h1>HDFC loans - Next step to dreams</h1>
+            <br />
+            <hr />
+            Logged In:
+            <asp:Label ID="lblUser" runat="server" Text="Logged in User"></asp:Label>&nbsp;&nbsp;&nbsp;
+            <asp:Button ID="btnLogOut" runat="server" Text="Log Out" OnClick="btnLogOut_Click" />
+            <hr />
+
+            <br />
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+            <hr />
+            <h2>Contact Us</h2>
+            <h3>HDFC loan systems</h3>
+            <h3>Mumbai , Maharashtra , India</h3>
+        </div>
+    </form>
+</body>
+</html>
